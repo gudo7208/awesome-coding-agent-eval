@@ -6,7 +6,7 @@ The tool stack you need to run an evaluation end-to-end.
 
 - [Evaluation Harness (46)](#harness)
 - [Sandbox & Execution (56)](#sandbox)
-- [Observability (12)](#observability)
+- [Observability (13)](#observability)
 - [LLM Judge Tools (9)](#judge-tool)
 
 <a id="harness"></a>
@@ -150,6 +150,7 @@ The tool stack you need to run an evaluation end-to-end.
 
 - [agentevals](https://github.com/agentevals-dev/agentevals) ⭐118 — Evaluates AI agents via OpenTelemetry traces in a framework-agnostic way.
 - [agenttrace](https://github.com/luoyuctl/agenttrace) — Replay and audit coding-agent JSONL sessions locally.
+- [Agnost AI](https://agnost.ai) — Evaluates production agent traces with LLM judges and gates PRs on evals.
 - [ax](https://github.com/Necmttn/ax) — Provide local observability for coding-agent sessions and costs.
 - [Braintrust](https://braintrust.dev) — Provide eval, logging, and observability for LLM applications.
 - [CodeTracer: Towards Traceable Agent States](https://arxiv.org/abs/2604.11641) — Provide tracing and observability for coding agent states.
