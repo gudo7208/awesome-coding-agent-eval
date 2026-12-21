@@ -3,7 +3,7 @@
   <p>A curated collection of 900+ resources for evaluating AI coding agents</p>
 
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/resources-978-blue" alt="Resources">
+  <img src="https://img.shields.io/badge/resources-979-blue" alt="Resources">
   <img src="https://img.shields.io/badge/updated-weekly-green" alt="Updated weekly">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--4.0-lightgrey" alt="License"></a>
   <img src="https://img.shields.io/badge/links-checked-brightgreen" alt="Link Check">
@@ -31,7 +31,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 | Understand what to evaluate | → [① Evaluation Dimensions](docs/1-dimensions.md) |
 | Find the right benchmark (563) | → [② Benchmarks](#-top-30-benchmarks) |
 | Understand scoring methods (148) | → [③ Methodology](#-evaluation-methodology) |
-| Set up evaluation infrastructure (123) | → [④ Toolchain](#-evaluation-toolchain) |
+| Set up evaluation infrastructure (124) | → [④ Toolchain](#-evaluation-toolchain) |
 | See agent rankings (23) | → [⑤ Leaderboards](#-leaderboards) |
 | Learn about benchmark pitfalls (121) | → [⑥ Meta-Analysis](#-meta-analysis--pitfalls) |
 | Design or audit scoring rubrics | → [⑦ Rubrics](docs/7-rubrics.md) |
@@ -291,7 +291,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 ## 🔧 Evaluation Toolchain
 
 <details>
-<summary>④ Evaluation Toolchain (123 resources)</summary>
+<summary>④ Evaluation Toolchain (124 resources)</summary>
 
 ### Evaluation Harness
 
@@ -364,6 +364,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 - 🔧 🐍 [agentevals](https://github.com/agentevals-dev/agentevals) — Evaluates AI agents via OpenTelemetry traces in a framework-agnostic way.
 - 🔧 [swe_bench_traces](https://github.com/codestoryai/swe_bench_traces) — Archives AI patch generation and evaluation traces on SWE-bench Lite.
 - 🔧 [Braintrust](https://braintrust.dev) — Provide eval, logging, and observability for LLM applications.
+- 🔧 [Agnost AI](https://agnost.ai) — Evaluates production agent traces with LLM judges and gates PRs on evals.
 - 📝 [CodeTracer: Towards Traceable Agent States](https://arxiv.org/abs/2604.11641) — Provide tracing and observability for coding agent states.
 - 📝 [RepoAgent](https://github.com/OpenBMB/RepoAgent) — LLM-powered framework for automated repository documentation generation.
 - 📝 [Systematic debugging for AI agents: Introducing the AgentRx framework](https://www.microsoft.com/en-us/research/blog/systematic-debugging-for-ai-agents-introducing-the-agentrx-framework/) — AgentRx framework for systematic debugging of AI agent failure trajectories.

@@ -152,6 +152,25 @@
     "status": "active"
   },
   {
+    "id": "agnost-ai",
+    "name": "Agnost AI",
+    "stage": "toolchain",
+    "subcategory": "observability",
+    "what": "Evaluates production agent traces with LLM judges and gates PRs on evals",
+    "type": "tool",
+    "website": "https://agnost.ai",
+    "tags": [
+      "observability",
+      "agent-eval",
+      "llm-as-judge",
+      "ci",
+      "commercial"
+    ],
+    "added_date": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "status": "active"
+  },
+  {
     "id": "build-reliable-ai-agents-with-amazon-bedrock-agentcore-evaluations",
     "name": "Build reliable AI agents with Amazon Bedrock AgentCore Evaluations",
     "stage": "toolchain",
