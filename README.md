@@ -3,7 +3,7 @@
   <p>A curated collection of 900+ resources for evaluating AI coding agents</p>
 
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/resources-978-blue" alt="Resources">
+  <img src="https://img.shields.io/badge/resources-979-blue" alt="Resources">
   <img src="https://img.shields.io/badge/updated-weekly-green" alt="Updated weekly">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC--BY--4.0-lightgrey" alt="License"></a>
   <img src="https://img.shields.io/badge/links-checked-brightgreen" alt="Link Check">
@@ -29,7 +29,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 |---|---|
 | Get started in 5 minutes | → [Getting Started Guide](docs/getting-started.md) |
 | Understand what to evaluate | → [① Evaluation Dimensions](docs/1-dimensions.md) |
-| Find the right benchmark (563) | → [② Benchmarks](#-top-30-benchmarks) |
+| Find the right benchmark (564) | → [② Benchmarks](#-top-30-benchmarks) |
 | Understand scoring methods (148) | → [③ Methodology](#-evaluation-methodology) |
 | Set up evaluation infrastructure (123) | → [④ Toolchain](#-evaluation-toolchain) |
 | See agent rankings (23) | → [⑤ Leaderboards](#-leaderboards) |
@@ -52,6 +52,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 
 ## 🔥 Recently Added
 
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) — Evaluates LLMs on writing Rattle code with a machine-checked proof
 - [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) — Evaluates full-stack website reconstruction by agents from browser exploration
 - [AgentSWE: Can Coding Agents Build the Agent You Actually Want?](https://github.com/VectorSpaceLab/AgentSWE) `arXiv 2026` — Evaluates agent creation, editing, and optimization on held-out requirements
 - [SpecGuardBench: Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications?](https://arxiv.org/abs/2610.16870) `arXiv 2026` — Evaluates specification-faithful validation harnesses on repository tasks
@@ -59,7 +60,6 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 - [TestSuiteBench: Coding Agents Struggle to Generate Strong Test Suites from Specifications](https://arxiv.org/abs/2610.13065) `arXiv 2026` — Measures application test-suite strength with requirement-derived mutants
 - [Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents](https://arxiv.org/abs/2610.20344) `arXiv 2026` — Evaluates generated coding-agent harnesses with deterministic mock-model tests
 - [Correct Code, Broken Contributions? SWE-CC: Benchmarking Repository Policy Compliance for Coding Agents](https://arxiv.org/abs/2610.06193) `arXiv 2026` — Audits repository-policy compliance in agent workflows and final patches
-- [SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents](https://github.com/DeepSoftwareAnalytics/SWE-Gate) — Evaluate functional correctness and review-constraint compliance
 
 ---
 
@@ -98,7 +98,7 @@ Of course, humans benefit too. The [Getting Started Guide](docs/getting-started.
 | [SWE Atlas](https://scale.com/leaderboard/sweatlas-qna) ✅ | Benchmark suite for coding agents on QA, test writing, and refactoring tasks | python, go, c, typescript | - | execution-based | 2025 | - |
 | [SWE-EVO](https://arxiv.org/html/2512.18470v2) ✅ | Benchmarks multi-step software evolution with 48 tasks across 7 OSS projects | python | 48 | execution-based | 2025 | - |
 
-→ [See all 563 benchmarks](docs/2-benchmarks.md)
+→ [See all 564 benchmarks](docs/2-benchmarks.md)
 
 ## 📖 Must-Read by Category
 

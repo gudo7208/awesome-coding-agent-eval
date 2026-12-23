@@ -12,7 +12,7 @@ SE Agent benchmarks organized by task type.
 - [Testing & QA (44)](#testing)
 - [Security & Vulnerability (52)](#security)
 - [Production-Derived (15)](#production)
-- [Code Generation (148)](#code-generation)
+- [Code Generation (149)](#code-generation)
 - [Feature Development (8)](#feature-development)
 - [Multi-Agent (15)](#multi-agent)
 
@@ -632,6 +632,7 @@ SE Agent benchmarks organized by task type.
 - [ProgramBench](https://arxiv.org/abs/2604.28500) — Evaluate if LLMs can rebuild programs from scratch.
 - [Python Code Generation by Asking Clarification Questions](https://arxiv.org/abs/2212.09885) — Benchmark for Python code generation with clarification question asking. 🐍
 - [QuantCode-Bench: A Benchmark for Evaluating the Ability of Large Language Models to Generate Executable Algorithmic Trading Strategies](https://arxiv.org/abs/2604.15151) — Evaluates LLM quantitative trading strategy code generation with backtesting.
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) — Evaluates LLMs on writing Rattle code with a machine-checked proof.
 - [React-ing to Grace Hopper 200: Five Open-Weights Coding Models, One React Native App, One GH200, One Weekend](https://arxiv.org/abs/2604.17187) — Benchmark open-weight coding models on React Native app generation.
 - [ReCode: Robustness Evaluation of Code Generation Models](https://arxiv.org/abs/2212.10264) — Robustness evaluation benchmark for code generation models via perturbations.
 - [ReCUBE: Evaluating Repository-Level Context Utilization in Code Generation](https://arxiv.org/abs/2603.25770) — Evaluates LLM cross-file context utilization in repo-level code generation.
