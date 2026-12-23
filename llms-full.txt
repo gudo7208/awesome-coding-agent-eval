@@ -1,8 +1,8 @@
 # Awesome Coding Agent Eval — Full Content
 
-> 978 curated resources for evaluating AI coding agents.
+> 979 curated resources for evaluating AI coding agents.
 
-## Benchmarks & Datasets (563)
+## Benchmarks & Datasets (564)
 
 ### Bug Fix & Issue Resolution (70)
 
@@ -77,7 +77,7 @@
 - [When Large Language Models Confront Repository-Level Automatic Program Repair: How Well They Done?](https://arxiv.org/abs/2403.00448): Evaluates LLMs on repository-level automated program repair tasks
 - [SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents](https://github.com/DeepSoftwareAnalytics/SWE-Gate): Evaluate functional correctness and review-constraint compliance. Method: execution-based
 
-### Code Generation (148)
+### Code Generation (149)
 
 - [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) [recommended]: Benchmark code generation with continuously updated problems. Lang: python, cpp, java. Method: execution-based. Stars: 854
 - [bigcodebench](https://github.com/bigcode-project/bigcodebench) [recommended]: Benchmarks LLMs on complex function calls, tool use, and instruction following. Lang: python. Method: execution-based. Stars: 499
@@ -227,6 +227,7 @@
 - [Cookie-Bench](https://arxiv.org/abs/2605.30000): Evaluate LLM-generated interactive web apps via reference-free interaction. Method: hybrid
 - [Verus-SpecGym](https://arxiv.org/abs/2605.26457): Evaluate LLM agents on translating informal specs to formal Verus/Rust. Method: execution-based
 - [Do LLMs Favor Their Providers? Vertical Integration Bias in Code Generation](https://arxiv.org/abs/2605.28515): Measure provider ecosystem bias in LLM-generated code. Method: execution-based
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval): Evaluates LLMs on writing Rattle code with a machine-checked proof. Method: execution-based
 
 ### Code Review (26)
 

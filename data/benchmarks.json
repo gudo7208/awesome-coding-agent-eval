@@ -118632,5 +118632,22 @@
     "status": "active",
     "eval_method": "execution-based",
     "scale": 500
+  },
+  {
+    "id": "rattle-llm-eval",
+    "name": "rattle-llm-eval",
+    "stage": "benchmark",
+    "subcategory": "code-generation",
+    "what": "Evaluates LLMs on writing Rattle code with a machine-checked proof",
+    "type": "repo",
+    "tags": [
+      "formal-verification",
+      "proof-generation",
+      "code-generation"
+    ],
+    "repo": "https://github.com/EricFinland/rattle-llm-eval",
+    "added_date": "2026-12-22",
+    "status": "active",
+    "eval_method": "execution-based"
   }
 ]

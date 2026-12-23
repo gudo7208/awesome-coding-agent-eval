@@ -1,14 +1,14 @@
 {
-  "total": 978,
+  "total": 979,
   "by_stage": {
-    "benchmarks": 563,
+    "benchmarks": 564,
     "leaderboards": 23,
     "meta-analysis": 121,
     "methodology": 148,
     "toolchain": 123
   },
   "by_subcategory": {
-    "code-generation": 157,
+    "code-generation": 158,
     "end-to-end": 121,
     "bug-fix": 70,
     "quality-study": 60,
@@ -37,14 +37,14 @@
   },
   "by_type": {
     "paper": 765,
-    "repo": 87,
+    "repo": 88,
     "tool": 58,
     "paper+repo": 51,
     "blog": 12,
     "leaderboard": 5
   },
   "by_status": {
-    "active": 978
+    "active": 979
   },
   "by_language": {
     "python": 154,
@@ -68,7 +68,7 @@
     "shell": 1
   },
   "by_eval_method": {
-    "execution-based": 220,
+    "execution-based": 221,
     "hybrid": 15,
     "llm-judge": 12,
     "human-eval": 7
@@ -92,7 +92,7 @@
     },
     {
       "tag": "code-generation",
-      "count": 176
+      "count": 177
     },
     {
       "tag": "swe-bench",
@@ -167,5 +167,5 @@
       "count": 28
     }
   ],
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-22"
 }
