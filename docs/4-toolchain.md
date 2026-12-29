@@ -4,7 +4,7 @@ The tool stack you need to run an evaluation end-to-end.
 
 ## Contents
 
-- [Evaluation Harness (46)](#harness)
+- [Evaluation Harness (47)](#harness)
 - [Sandbox & Execution (56)](#sandbox)
 - [Observability (12)](#observability)
 - [LLM Judge Tools (9)](#judge-tool)
@@ -60,6 +60,7 @@ The tool stack you need to run an evaluation end-to-end.
 
 - [SanityHarness](https://github.com/lemon07r/SanityHarness) ⭐220 — Provide a sanity-check harness for agent evaluation pipelines. 🌐
 - [sb-cli](https://github.com/SWE-bench/sb-cli) ⭐63 — Official SWE-bench CLI tool for running remote evaluation tasks.
+- [SkillDelta](https://github.com/4onv/skilldelta) — Measures how coding instructions affect pass rates on paired test runs.
 - [SkillReducer: Optimizing LLM Agent Skills for Token Efficiency](https://arxiv.org/abs/2603.29919) — Compress agent skill descriptions 48% and bodies 39% while improving quality.
 - [smolagents](https://github.com/huggingface/smolagents) — Hugging Face lightweight framework for building and running LLM-powered agents. 🤝 🐍
 - [squeez](https://github.com/KRLabsOrg/squeez) ⭐11 — Compresses verbose tool outputs for coding agents via LoRA fine-tuning.

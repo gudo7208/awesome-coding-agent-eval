@@ -3970,5 +3970,27 @@
     "added_date": "2026-10-23",
     "last_verified": "2026-10-23",
     "status": "active"
+  },
+  {
+    "id": "skilldelta",
+    "name": "SkillDelta",
+    "stage": "toolchain",
+    "subcategory": "harness",
+    "what": "Measures how coding instructions affect pass rates on paired test runs",
+    "type": "repo",
+    "repo": "https://github.com/4onv/skilldelta",
+    "tags": [
+      "coding-agents",
+      "agent-skills",
+      "evaluation-harness",
+      "code-generation"
+    ],
+    "eval_method": "execution-based",
+    "added_date": "2026-12-29",
+    "last_verified": "2026-12-29",
+    "status": "active",
+    "limitations": [
+      "The offline demo uses simulated outputs. Live runs require a model or agent worker and Docker."
+    ]
   }
 ]
